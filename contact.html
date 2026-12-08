@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact DBL Tech | Book a Consultation</title>
+  <meta name="description" content="Contact DBL Tech in F-10 Markaz or Blue Area, Islamabad to book a free consultation about software, cloud, cybersecurity or IT support.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- soft coloured shapes behind the whole page -->
+  <div class="bg-blobs" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="DBL Tech home">
+        <span class="brand-mark" aria-hidden="true">D</span>
+        <span>DBL Tech</span>
+      </a>
+
+      <!-- Mobile menu: the checkbox holds the open/closed state, no script needed -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open main menu">
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true"><span class="burger"></span></label>
+
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="case-studies.html">Case Studies</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="careers.html">Careers</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--small header-cta" href="contact.html">Let&rsquo;s Talk</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-banner">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li aria-current="page">Contact</li>
+          </ol>
+        </nav>
+        <h1>Let&rsquo;s talk about your <span class="grad">project</span></h1>
+        <p>Tell us a little about what you need. A consultant will reply within one working day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <!-- Without a server-side script the form posts nowhere; the action is ready for a handler -->
+        <form class="card" action="#" method="post">
+          <h2>Send us a message</h2>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" autocomplete="name" required placeholder=" ">
+            </div>
+            <div class="form-field">
+              <label for="company">Company</label>
+              <input type="text" id="company" name="company" autocomplete="organization" placeholder=" ">
+            </div>
+            <div class="form-field">
+              <label for="email">Work email</label>
+              <input type="email" id="email" name="email" autocomplete="email" required placeholder=" ">
+            </div>
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9+ ]{10,15}" placeholder=" " aria-describedby="phone-hint">
+              <span class="hint" id="phone-hint">Digits, spaces and + only</span>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="service">Service you are interested in</label>
+              <select id="service" name="service" required>
+                <option value="">Please choose</option>
+                <option>Custom software</option>
+                <option>Cloud and infrastructure</option>
+                <option>Cybersecurity</option>
+                <option>Managed IT support</option>
+                <option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="form-field form-field--full">
+              <label for="message">How can we help?</label>
+              <textarea id="message" name="message" required minlength="20" placeholder=" " aria-describedby="message-hint"></textarea>
+              <span class="hint" id="message-hint">At least 20 characters</span>
+            </div>
+            <div class="form-field form-field--full">
+              <label class="checkbox">
+                <input type="checkbox" name="consent" required>
+                <span>I agree that DBL Tech may use these details to reply to my enquiry.</span>
+              </label>
+            </div>
+          </div>
+          <p><button class="btn" type="submit">Send message</button></p>
+        </form>
+
+        <aside class="contact-card">
+          <h2>Our offices</h2>
+          <dl>
+            <dt>F-10 Markaz (head office)</dt>
+            <dd>F-10 Markaz, Islamabad</dd>
+            <dt>Blue Area</dt>
+            <dd>Blue Area, Islamabad</dd>
+            <dt>Phone</dt>
+            <dd><a href="tel:+9200000000000">+92 00000000000</a></dd>
+            <dt>Email</dt>
+            <dd><a href="mailto:hello@dbltech.example">hello@dbltech.example</a></dd>
+            <dt>Opening hours</dt>
+            <dd>Monday to Friday, 9:00 to 18:00 PKT</dd>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-cta">
+        <h2>Ready to make it <span class="grad">happen?</span></h2>
+        <a class="btn btn--light" href="contact.html">Start your project <span aria-hidden="true">&rarr;</span></a>
+      </div>
+
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html" aria-label="DBL Tech home">
+            <span class="brand-mark" aria-hidden="true">D</span>
+            <span>DBL Tech</span>
+          </a>
+          <p>Software, cloud and security services for growing businesses in Pakistan and the Gulf. Built in Islamabad since 2014.</p>
+        </div>
+
+        <div>
+          <h2>Navigate</h2>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="case-studies.html">Case studies</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="careers.html">Careers</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Services</h2>
+          <ul>
+            <li><a href="services.html">Custom software</a></li>
+            <li><a href="services.html">Cloud and infrastructure</a></li>
+            <li><a href="services.html">Cybersecurity</a></li>
+            <li><a href="services.html">Managed IT support</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2>Get in touch</h2>
+          <address>
+            <ul>
+              <li>F-10 Markaz, Islamabad</li>
+              <li><a href="tel:+9200000000000">+92 00000000000</a></li>
+              <li><a href="mailto:hello@dbltech.example">hello@dbltech.example</a></li>
+              <li>Mon to Fri, 9:00 to 18:00 PKT</li>
+            </ul>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 DBL Tech (Private) Limited. All rights reserved.</p>
+        <p><a href="faq.html">Privacy</a> &middot; <a href="faq.html">Terms</a> &middot; <a href="contact.html">Accessibility</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
